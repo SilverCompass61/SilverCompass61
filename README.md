@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm SilverCompass61 🔐
 
-<!--
-**SilverCompass61/SilverCompass61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student · C
 
-Here are some ideas to get you started:
+> Morning! Machine learning engineer • anime 🎧 ✌️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- `Go & PostgreSQL`
+- `TypeScript`
+- `SQL`
+- `TypeScript & React`
+- `Python & SQL`
+- Loves CTFs
+- Trying to keep the plants alive
+- 💬 Ask me about self-hosting
+- 🌱 Learning Thai and Estonian
+- 🗣️ Speaks Korean, Portuguese & a bit of Japanese
+- 🔭 Currently building a Rust rewrite of something
+- 🔨 Building a notes app
+- 📚 Learning Kotlin and Haskell
+- 🧪 Exploring self-hosting
+
+_Thanks for stopping by!_
